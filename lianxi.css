@@ -1,0 +1,51 @@
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color:rgb(231, 242, 248);
+}
+
+.title{
+    color:rgb(234, 191, 248);
+    font-size: 36px;
+    font-weight: 1000;
+}
+
+.intro{
+    color:rgb(179, 204, 179);
+    font-size: 18px;
+    margin-top: 50px;
+}
+
+.card{
+    background:rgb(172, 203, 230);
+    padding:20px;
+    width: 280px;
+    border-radius: 20px;
+    box-shadow:5px 2px 20px rgba(0, 0, 0, 0.48) ;
+    transition: all 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+
+}
+.container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-links {
+    display:flex;
+    gap:15px;
+}
+
+.nav-links a{
+    color:rgb(34, 117, 159);
+}

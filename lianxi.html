@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+    <link rel="stylesheet" href="lianxi.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2 class="logo">
+            JiWei
+        </h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">AI</a>
+            <a href="#">English</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+    <h1 class="title">Jiwei's growth lab</h1>
+
+    <p class="intro">
+        Record everything in my life
+    </p>
+
+<div class="container">
+
+    <div class="card">
+        <h2>AI Learning</h2>
+        <p>Learn AI every day.</p>
+    </div>
+
+    <div class="card">
+        <h2>English</h2>
+        <p>English is very important.</p>
+    </div>
+
+    <div class="card">
+        <h2>Fitting</h2>
+        <p>Diet,Exercise,Sleep,and midset. </p>
+    </div>
+</div>
+
+<button>look at me</button>
+<p id="text1">I'm here</p>
+
+<button onclick="changeText()">click me</button>
+<p id="text">I love you</p>
+
+<script>
+function changeText(){
+    document.getElementById("text").innerText="I don't love you."
+}
+</script>
+
+<button onclick="countText()">click me again</button>
+<p id="count">0</p>
+
+<script>
+let count = 0                  //表示count是一个容器
+function countText(){
+    count++;
+    document.getElementById("count").innerText=count;
+}
+</script>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

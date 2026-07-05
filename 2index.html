@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My personal website</title>
+    <link rel="stylesheet" href="2style.css">
+</head>
+<body>
+    <button onclick="changetext()">click me</button>
+    <p id="text">I love you</p>
+
+    <script>
+    function changetext(){
+        document.getElementById("text").innerText="I don't love you"
+    }
+    </script>
+
+    <button onclick="addcount()">click me again</button>
+    <p id="count">0</p>
+
+    <script>
+    let count = 0
+    function addcount(){
+        count=count+10;
+        document.getElementById("count").innerText=count;
+    }
+    </script>
+
+    <header>
+        navigation bar
+    </header>
+
+    <main>
+        <section>
+            <h2>My personal website</h2>
+            <h3>About me</h3>
+            <p>I'm vivi,I'm currently learning front-end development</p>
+        </section>
+
+        <section>
+            <h2>Learning experience</h2>
+            <p>I learned a little bit of python basics before.</p>
+            <p>Now i'm learning to make a personal website and constantly improving it.</p>
+            <p>By the way,I'm also learning English,and English is very important for every one.</p>
+        </section>
+
+        <section>
+            <h2>project</h2>
+            <p>a personal website</p>
+        </section>
+
+        <section>
+            <h2>Contact me</h2>
+            <a class="email-link" href="mailto:980982993@qq.com">980982993@qq.com</a>
+        </section>
+
+    </main>
+
+    <footer>
+        property in copyright
+    </footer>
+
+</body>
+</html>
